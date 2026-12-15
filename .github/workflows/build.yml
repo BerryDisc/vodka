@@ -59,6 +59,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: vodka-${{ github.sha }}
-          path: dist/**
+          path: |
+            dist/*
+            !dist/*/
+            !dist/*/**
           if-no-files-found: error
           retention-days: 30
