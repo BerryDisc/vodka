@@ -53,7 +53,7 @@ jobs:
 
       - name: Build release
         shell: pwsh
-        run: .\scripts\build-release.ps1
+        run: .\scripts\build-release.ps1 -AllowDirty
 
       - name: Upload dist
         uses: actions/upload-artifact@v4
