@@ -60,8 +60,8 @@ jobs:
         with:
           name: vodka-${{ github.sha }}
           path: |
-            dist/*
-            !dist/*/
-            !dist/*/**
+            dist/*.zip
+            dist/*.exe
+            dist/SHA256SUMS.txt
           if-no-files-found: error
           retention-days: 30
